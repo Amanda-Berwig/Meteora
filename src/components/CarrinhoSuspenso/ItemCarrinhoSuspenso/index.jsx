@@ -2,13 +2,11 @@ import React from "react";
 import Quantidade from "@/components/Quantidade";
 import Botao from "@/components/Botao";
 import ValorFormatado from "@/components/ValorFormatado";
+import { CarrinhoContext } from "../../../context/CarrinhoContext";
 
-const ItemCarrinhoSuspenso = ({
-  itemCarrinho,
-  removerProdutoCarrinho,
-  adicionarProduto,
-  removerProduto,
-}) => {
+const ItemCarrinhoSuspenso = () => {
+  const { removerProduto, adicionarProduto } =
+    React.useContext(CarrinhoContext);
   return (
     <li>
       <>
